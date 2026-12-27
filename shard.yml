@@ -1,0 +1,10 @@
+name: ara5673
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Child Safety at Home Guide — Interactive child safety at home guide with educational guidance, myths and truths and FAQs (ARA 5673, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5673:
+    main: src/main.cr
