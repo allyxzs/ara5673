@@ -1,0 +1,33 @@
+{
+ "n": 5673,
+ "name": "Child Safety at Home Guide",
+ "function": "Interactive child safety at home guide with educational guidance, myths and truths and FAQs",
+ "palette": "#ff9770",
+ "layout": "wave",
+ "port": 56730,
+ "defaults": [
+  20.0,
+  5.0,
+  1.0,
+  10.0
+ ],
+ "result": [
+  15.0,
+  1.5,
+  15.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (child safety checks at home)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"34\" r=\"14\" fill=\"none\" stroke=\"#ff9770\" stroke-width=\"6\"/><path d=\"M28 102 q0-34 32-34 q32 0 32 34 M44 88 h32\" fill=\"none\" stroke=\"#ff9770\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
